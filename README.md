@@ -68,12 +68,12 @@ npm run preview
 ```
 
 
-Here is a demo of my work:
-https://github.com/user-attachments/assets/a89efd98-ce88-4084-9f03-52b3a981008e
-
-
-
-
 ## Disclaimer
 
 This is a non-commercial fan project created for learning and portfolio purposes. Grand Theft Auto, GTA VI, Rockstar Games, and associated logos or trademarks belong to their respective owners.
+
+
+
+
+##Here is a demo of my work:
+https://github.com/user-attachments/assets/a89efd98-ce88-4084-9f03-52b3a981008e
